@@ -49,9 +49,21 @@ Explainable AI decision support for ovarian cancer treatment
 3D topological and morphological analysis of microvascular networks  
 `MATLAB` &nbsp; `Microfluidics` &nbsp; `3D Imaging`
 
-## Check out OpenShot-Y
-[![OpenShot-Y](./profile/pin-openshot-y.svg)](https://www.albertorota.dev/openshot)
-&nbsp;
+## Check out OpenShot-Y!
+
+<a href="https://www.albertorota.dev/openshot">
+  <img src="./profile/pin-openshot-y.svg" align="left" width="49%" alt="OpenShot-Y">
+</a>
+
+**🟠 The best screenshot app for MacOS! Free forever!**
+
+Smart capture, scrolling screenshots, annotation, redaction and GIF recording. No network connections.
+
+[Download](https://github.com/alberto-rota/OpenShot-Y/releases/latest) · [Install guide](https://www.albertorota.dev/openshot/install.html) · [Manual](https://www.albertorota.dev/openshot/docs.html) · [Source](https://github.com/alberto-rota/OpenShot-Y)
+
+<sub>macOS 15+ · Apple silicon and Intel</sub>
+
+<br clear="left">
 
 ## Open Stuff - Terminal Tools - VSC Extensions
 This stuff I build to solve my own issues. 
