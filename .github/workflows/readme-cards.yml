@@ -89,6 +89,14 @@ jobs:
           path: profile/pin-medview.svg
           token: ${{ env.TOKEN }}
 
+      - name: Pin - OpenShot-Y
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=alberto-rota&repo=OpenShot-U&${{ env.COMMON }}&description_lines_count=2
+          path: profile/pin-openshot-y.svg
+          token: ${{ env.TOKEN }}
+                
       - name: Inject PyPI and VS Code download counts
         run: python3 scripts/inject_pypi_downloads.py
 

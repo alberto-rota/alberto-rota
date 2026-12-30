@@ -50,7 +50,7 @@ Explainable AI decision support for ovarian cancer treatment
 `MATLAB` &nbsp; `Microfluidics` &nbsp; `3D Imaging`
 
 ## Check out OpenShot-Y
-[![OpenShot-Y](./profile/pin-openshot-y.svg)]([https://github.com/alberto-rota/Open](https://www.albertorota.dev/openshot))
+[![OpenShot-Y](./profile/pin-openshot-y.svg)](https://www.albertorota.dev/openshot)
 &nbsp;
 
 ## Open Stuff - Terminal Tools - VSC Extensions
