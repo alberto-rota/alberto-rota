@@ -49,6 +49,9 @@ Explainable AI decision support for ovarian cancer treatment
 3D topological and morphological analysis of microvascular networks  
 `MATLAB` &nbsp; `Microfluidics` &nbsp; `3D Imaging`
 
+## Check out OpenShot-Y
+[![OpenShot-Y](./profile/pin-openshot-y.svg)]([https://github.com/alberto-rota/Open](https://www.albertorota.dev/openshot))
+&nbsp;
 
 ## Open Stuff - Terminal Tools - VSC Extensions
 This stuff I build to solve my own issues. 
