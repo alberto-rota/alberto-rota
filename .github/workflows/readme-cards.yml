@@ -93,7 +93,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=alberto-rota&repo=OpenShot-U&${{ env.COMMON }}&description_lines_count=2
+          options: username=alberto-rota&repo=OpenShot-Y&${{ env.COMMON }}&description_lines_count=2
           path: profile/pin-openshot-y.svg
           token: ${{ env.TOKEN }}
                 
